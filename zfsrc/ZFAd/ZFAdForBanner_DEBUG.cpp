@@ -32,7 +32,7 @@ public:
             }
             implForAd(ad)->notifyAdOnClose(ad);
         } ZFLISTENER_END()
-        _view->observerAdd(ZFUIView::E_ViewOnEvent(), viewOnEvent);
+        _view->observerAdd(ZFUIView::E_ViewOnMouseEvent(), viewOnEvent);
         ad->internalBgView(_view)->sizeFill();
 
         _dummy = zfobj<ZFUIView>();
