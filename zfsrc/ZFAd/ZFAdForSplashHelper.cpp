@@ -174,7 +174,7 @@ ZFMETHOD_DEFINE_1(ZFAdForSplashHelper, zfautoT<ZFTaskId>, load
             , ZFListener, onLoadStop
             ) {
         if(onLoadStop) {
-            owner->d->onLoadStopList.removeElement(onLoadStop);
+            ZFCoreArrayRemoveElement(owner->d->onLoadStopList, onLoadStop);
         }
     } ZFLISTENER_END()
     taskId->stopImpl(stopImpl);
