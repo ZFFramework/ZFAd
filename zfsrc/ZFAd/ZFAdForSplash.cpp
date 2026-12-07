@@ -145,7 +145,7 @@ ZFMETHOD_DEFINE_1(ZFAdForSplash, zfautoT<ZFTaskId>, load
             , ZFListener, onLoadedWrap
             ) {
         if(owner) {
-            ZFCoreArrayRemoveElement(owner->d->onLoadStopList, onLoadedWrap);
+            owner->d->onLoadStopList.removeElement(onLoadedWrap);
         }
     } ZFLISTENER_END()
     taskId->stopImpl(stopImpl);

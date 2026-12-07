@@ -108,7 +108,7 @@ ZFMETHOD_DEFINE_1(ZFAdForRewardHelper, zfautoT<ZFTaskId>, load
             , ZFListener, onLoadStop
             ) {
         if(onLoadStop) {
-            ZFCoreArrayRemoveElement(owner->d->onLoadStopList, onLoadStop);
+            owner->d->onLoadStopList.removeElement(onLoadStop);
         }
     } ZFLISTENER_END()
     taskId->stopImpl(stopImpl);
